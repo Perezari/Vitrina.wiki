@@ -27,11 +27,3 @@ flowchart TD
     A2 -- "Generates SVG content" --> A4
     A1 -- "Supplies branding logos" --> A4
 ```
-
-## Chapters
-
-1. [Technical Diagram Renderer (SVG)](1_Technical_Diagram_Renderer.md)
-2. [Product Configuration & Rules](2_product_configuration_rules.md)
-3. [User Interface & Input Management](3_user_interface_input_management.md)
-4. [Excel Data Integration & Unit Lookup](4_excel_data_integration_unit_lookup.md)
-5. [PDF Generation & Batch Export](5_pdf_generation_batch_export.md)

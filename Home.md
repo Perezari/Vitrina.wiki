@@ -30,7 +30,7 @@ flowchart TD
 
 ## Chapters
 
-1. [Technical Diagram Renderer (SVG)](01_technical_diagram_renderer__svg__.md)
+1. [Technical Diagram Renderer (SVG)](https://github.com/Perezari/Vitrina/wiki/Chapter-1:-Technical-Diagram-Renderer-(SVG))
 2. [Product Configuration & Rules](02_product_configuration___rules_.md)
 3. [User Interface & Input Management](03_user_interface___input_management_.md)
 4. [Excel Data Integration & Unit Lookup](04_excel_data_integration___unit_lookup_.md)

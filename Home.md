@@ -8,16 +8,11 @@ This project, "Vitrina," is an application that helps **automatically generate t
 
 ```mermaid
 flowchart TD
-    A0["User Interface & Input Management
-"]
-    A1["Product Configuration & Rules
-"]
-    A2["Technical Diagram Renderer (SVG)
-"]
-    A3["Excel Data Integration & Unit Lookup
-"]
-    A4["PDF Generation & Batch Export
-"]
+    A0["User Interface & Input Management"]
+    A1["Product Configuration & Rules"]
+    A2["Technical Diagram Renderer (SVG)"]
+    A3["Excel Data Integration & Unit Lookup"]
+    A4["PDF Generation & Batch Export"]
     A0 -- "Triggers rendering" --> A2
     A0 -- "Retrieves configurations" --> A1
     A0 -- "Loads Excel data" --> A3
